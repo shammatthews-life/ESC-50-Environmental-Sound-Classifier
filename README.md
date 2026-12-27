@@ -35,6 +35,25 @@ AST implementation is included, but its pretrained weight download remained
 blocked by Hugging Face CDN/DNS retries. The exact evidence is in
 [experiment-evidence.md](docs/experiment-evidence.md).
 
+## Browser ONNX demo
+
+PANNs fold 1 was exported with the spectrogram frontend included:
+
+- ONNX size: 308.44 MiB
+- Fold 1 PyTorch accuracy: 86.25%
+- Fold 1 ONNX accuracy: 86.25%
+- Prediction agreement: 100.00%
+- Maximum absolute logit difference: `0.000052`
+
+The static browser demo is in [web/](web/). It requests the top three ESC-50
+classes through ONNX Runtime Web and prefers WebGPU with a WASM fallback.
+
+R2 and Cloudflare Pages deployment are prepared but not completed because no
+Cloudflare account credentials or Wrangler login are available in this
+environment. Uploading the model to R2 and setting `MODEL_URL` are the remaining
+authenticated steps. Details and exact verification commands are in
+[panns-onnx-cloudflare.md](docs/panns-onnx-cloudflare.md).
+
 ## Requirements and GPU
 
 - Windows 10/11, Python 3.10–3.12, PowerShell, and an NVIDIA GPU with a current

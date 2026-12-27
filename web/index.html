@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ESC-50 PANNs ONNX Demo</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main>
+    <h1>ESC-50 PANNs ONNX Demo</h1>
+    <p>
+      Upload a sound. This page resamples it to 32 kHz, pads or trims it to five
+      seconds, and runs the exported PANNs CNN14 model entirely in your browser.
+    </p>
+    <section class="panel">
+      <label for="audio">Choose audio</label>
+      <input id="audio" type="file" accept="audio/*">
+      <button id="run" disabled>Analyze sound</button>
+      <div id="status" aria-live="polite">Loading model...</div>
+      <ol id="results"></ol>
+    </section>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>
