@@ -154,6 +154,29 @@ decision score.
 - ESC-50 is small; use the mean across all five held-out folds rather than a
   single fold as the headline result.
 
+## Live browser demo
+
+Start the local web demo:
+
+```powershell
+.\run_demo.ps1
+```
+
+Then open `http://127.0.0.1:8000/`. You can upload a WAV, MP3, FLAC, OGG,
+M4A, or AAC file and select PANNs, CNN, or MFCC.
+
+For public deployment, use the included Dockerfile and `render.yaml`.
+GitHub Pages cannot run this server. See [the complete beginner guide](docs/complete-project-guide.md)
+for architecture, data, categories, training, results, limitations, and cloud
+deployment choices.
+
+Temporary public link created during verification:
+**https://event-limousines-graphs-knowledge.trycloudflare.com**
+
+This is an account-less Cloudflare quick Tunnel. It can stop when this computer,
+the tunnel process, or internet connection closes. It is suitable for a demo;
+it is not a permanent or uptime-guaranteed deployment.
+
 See [the action-by-action notes](docs/action-log.md) and each linked guide for
 the rationale, implementation, and exact usage of the project actions.
 
